@@ -1,0 +1,7 @@
+This is a WIP, so not all things are documented!
+<h1>Classes in the Night1 style sheet.</h1>
+<br>
+<code>.body</code> Text align is set to left with <code>text-align:left;</code>, and 5 % padding is added with <code>padding:5%;</code> Percent is used so this page is more mobile friendly.
+<h1> Tag selectors in the Night1 style sheet.</h1>
+<code>body</code> Background color is set to black with <code>background-color:black;</code>, text color is set to white with <code>color:white;</code>, and font family is set to sans-serif with <code>font-family:sans-serif;</code>.
+<br>
